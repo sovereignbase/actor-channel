@@ -195,9 +195,9 @@ Vitest: 54 passed, 0 failed, 0 skipped, 0 todo. Result: passed.
 
 | Runtime                      | Version                                                | Result |
 | ---------------------------- | ------------------------------------------------------ | ------ |
-| Node.js                      | v24.22.1                                               | Passed |
-| Bun                          | 1.4.4                                                  | Passed |
-| Deno                         | deno 2.9.8 (stable, release, x86_64-unknown-linux-gnu) | Passed |
+| Node.js                      | v24.22.3                                               | Passed |
+| Bun                          | 1.4.5                                                  | Passed |
+| Deno                         | deno 2.9.9 (stable, release, x86_64-unknown-linux-gnu) | Passed |
 | Vercel Edge Runtime          | 4.0.1                                                  | Passed |
 | Cloudflare Workers (workerd) | 1.20261023.1                                           | Passed |
 
